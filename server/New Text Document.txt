@@ -1,0 +1,14 @@
+https://www.npmjs.com/
+npm init --y
+npm i dotenv
+npm i body-parser
+npm i express
+npm i mongoose
+npm install --save-dev nodemon
+
+https://youtu.be/z3WBRBcS3Io?si=BWHDbYg3vOKSZew6
+
+
+
+
+
